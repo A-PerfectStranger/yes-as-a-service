@@ -1,0 +1,28 @@
+# Version control & local secrets
+.git/
+.gitignore
+.env*
+.firebaserc
+
+# Build/cache artifacts (keep node_modules/ unignored for --no-build)
+.venv/
+venv/
+__pycache__/
+*.pyc
+.next/cache/
+node_modules/.cache/
+.cache/
+.turbo/
+coverage/
+*.map
+*.d.ts
+*.tsbuildinfo
+
+# Non-runtime repository files
+Dockerfile
+.dockerignore
+.devcontainer.json
+assets/
+test/
+README.md
+LICENSE

@@ -1,7 +1,7 @@
 # ✅ Yes-as-a-Service
 
 <p align="center">
-  <img src="./assets/imgs/yaas-banner.jpg" width="800" alt="Yes-as-a-Service Banner" />
+  <img src="./assets/imgs/yaas-banner.png" width="260" alt="Yes-as-a-Service Banner" />
 </p>
 
 Ever needed a funny, enthusiastic, or chaotically optimistic way to say **"yes"**?  
@@ -12,6 +12,12 @@ Built for humans, hype squads, and good vibes.
 ---
 
 ## 🚀 API Usage
+
+**Base URL**
+
+```
+https://yes-as-a-service-1019354093712.us-east1.run.app/yes
+```
 
 **Endpoints**
 
@@ -27,7 +33,7 @@ GET /yes
 ```
 
 ```bash
-curl http://localhost:3000/yes
+curl https://yes-as-a-service-1019354093712.us-east1.run.app/yes
 ```
 
 ### ✅ Example Response
@@ -116,7 +122,7 @@ npm test
 yes-as-a-service/
 ├── assets/
 │   └── imgs/
-│       └── yaas-banner.jpg   # Banner illustration
+│       └── yaas-banner.png   # Banner image
 ├── test/
 │   └── api.test.js           # Automated API & dataset tests
 ├── index.js                  # Express API server
