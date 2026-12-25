@@ -40,7 +40,7 @@ curl https://yes-as-a-service.cloud.run/yes
 
 ```json
 {
-  "reason": "Future Me just sent a postcard from next week saying: 'Thank you for saying yes to this.'"
+  "reason": "I checked my schedule and it turns out I'm free for good decisions."
 }
 ```
 
