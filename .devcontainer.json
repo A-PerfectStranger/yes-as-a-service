@@ -1,0 +1,13 @@
+{
+  "name": "Yes-as-a-Service",
+  "image": "docker.io/node:22-alpine",
+  "features": {
+    "ghcr.io/cirolosapio/devcontainers-features/alpine-git:0": {}
+  },
+  "forwardPorts": [3000],
+  "postCreateCommand": "npm install",
+  "shutdownAction": "stopContainer",
+  "containerEnv": {
+    "NODE_ENV": "development"
+  }
+}
