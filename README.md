@@ -176,4 +176,4 @@ Created with relentless optimism by [A-PerfectStranger](https://github.com/A-Per
 
 > "I hooked Yes-as-a-Service up to my pull request review bot and now it approves everything with confetti and snacks. Productivity is up 400%, stability is a vibe. 10/10, dangerously encouraging."
 >
-> — **Definitely Someone Real** (probably)
+> — **Definitely Someone Real**
