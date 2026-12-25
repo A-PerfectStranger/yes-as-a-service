@@ -33,7 +33,7 @@ GET /yes
 ```
 
 ```bash
-curl https://yes-as-a-service-1019354093712.us-east1.run.app/yes
+curl https://yes-as-a-service.cloud.run/yes
 ```
 
 ### ✅ Example Response
