@@ -16,7 +16,7 @@ Built for humans, hype squads, and good vibes.
 **Base URL**
 
 ```
-https://yes-as-a-service-1019354093712.us-east1.run.app/yes
+https://yes-as-a-service.cloud.run/yes
 ```
 
 **Endpoints**
